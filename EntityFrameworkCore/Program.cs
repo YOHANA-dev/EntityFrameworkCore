@@ -138,7 +138,7 @@ namespace EntityFrameworkCore
             #endregion
 
             #endregion
-
+                  
             #region Session 02
 
             #region Query Object Model
