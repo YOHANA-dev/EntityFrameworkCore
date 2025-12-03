@@ -11,7 +11,7 @@ namespace EntityFrameworkCore
         {
             using CompanyDBContext dbContext = new CompanyDBContext();
 
-
+                
             #region Session 01
 
 
@@ -21,7 +21,7 @@ namespace EntityFrameworkCore
              * Features :-
              *        - Object Relational Mapper [ORM] => Full ORM
              *        - Auto Tracker
-             *        - Support Migrations
+             *        - Support Migrations 
              *        - Support LINQ
              *        - Cross Platform
              *        - Support Multiple Databases
